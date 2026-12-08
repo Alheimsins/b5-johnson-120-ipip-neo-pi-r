@@ -28,7 +28,7 @@ console.log(getItems()) // returns English
 
 console.log(getItems('no')) // returns Norwegian
 
-console.log(getItems('en', true)) // returns English shuffeled
+console.log(getItems('en', true)) // returns English shuffled
 ```
 
 returns an [array with questions and choices](examples/items-en.json)
@@ -89,7 +89,7 @@ returns an [array with questions and choices](examples/items-en.json)
 | et   | Estonian  | René Mõttus, Helle Pullmann, Jüri Allik, Liina Haring, Kenn Konstabel, and Anu Realo |
 | de   | German    | Heinz Streib and Manuela Wiedmaier |
 | jp   | Japanese  | Omar Karlin |
-| ur   | Urdru     | Engr. Ahmad Khan |
+| ur   | Urdu      | Engr. Ahmad Khan |
 | pt-br| Portuguese (Brazil) | Grazziano Duarte |
 | ru   | Russian   | [Javid Askerov](https://github.com/askeroff), [Olga V](https://github.com/berrybell) |
 | zh-cn| Simplified Chinese | [Roy Jia](https://github.com/RoyJia) |
@@ -99,10 +99,10 @@ returns an [array with questions and choices](examples/items-en.json)
 | hi   | Hindi     | [Punit Singh](https://github.com/thepunitsingh) |
 | uk   | Ukrainian | [Elena Kunina](https://github.com/Menolas) |
 | ar   | Arabic    | Rayan Khan |
-| he   | Hebew     | Ben Perry |
+| he   | Hebrew     | Ben Perry |
 | pl   | Polish    | Maryla Królikowska |
 | ko   | Korean    | [TimeTREE](https://github.com/TimeTREE98) |
-| ro   | Romanian  | [Cătălin Topală](https://github.com/catalintopala)
+| ro   | Romanian  | [Cătălin Topală](https://github.com/catalintopala) |
 | ca   | Catalan   | Èric Arnau Soler Professor de filosofia Institut el Joncar Barcelona |
 
 
