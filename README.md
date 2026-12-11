@@ -27,11 +27,11 @@ console.log(getQuestions()) // returns questions in English
 console.log(getItems()) // returns English
 
 console.log(getItems('no')) // returns Norwegian
-
-console.log(getItems('en', true)) // returns English shuffeled
 ```
 
-returns an [array with questions and choices](examples/items-en.json)
+`getItems(lang)` returns an [array with questions and choices](examples/items-en.json)
+in the inventory's original order. If you need a randomized display order, shuffle
+the returned array in your application; `getItems` does not shuffle it.
 
 ```JavaScript
 [
